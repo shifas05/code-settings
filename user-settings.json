@@ -1,0 +1,205 @@
+{
+  "diffEditor.ignoreTrimWhitespace": false,
+  "editor.detectIndentation": true,
+  "editor.fontFamily": "Anonymous Pro",
+  "editor.fontLigatures": true,
+  "editor.formatOnPaste": false,
+  "editor.inlineSuggest.enabled": true,
+  "editor.linkedEditing": true,
+  "editor.minimap.enabled": true,
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.snippetSuggestions": "top",
+  "editor.tabSize": 2,
+  // "workbench.editor.showTabs": "none",
+  "editor.tokenColorCustomizations": {
+      "textMateRules": [
+          {
+              "scope": [
+                  "keyword.operator",
+                  "punctuation.separator"
+              ],
+              "settings": {
+                  "fontStyle": ""
+              }
+          },
+          {
+              "scope": [
+                  "comment",
+                  "comment.block"
+              ],
+              "settings": {
+                  "fontStyle": "italic",
+                  "foreground": "#F5F"
+              }
+          },
+          {
+              "name": "envKeys",
+              "scope": "string.quoted.double.env,source.env,constant.numeric.env",
+              "settings": {
+                  "foreground": "#19354900"
+              }
+          }
+      ]
+  },
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "emmet.showAbbreviationSuggestions": false,
+  "eslint.enable": true,
+  "eslint.validate": [
+      "vue",
+      "react",
+      "typescript",
+      "html",
+      "javascript"
+  ],
+  "explorer.openEditors.visible": 1,
+  "extensions.ignoreRecommendations": true,
+  "files.autoSave": "onWindowChange",
+  "git.autofetch": true,
+  "git.openRepositoryInParentFolders": "never",
+  "screencastMode.keyboardOptions": {
+      "showCommandGroups": false,
+      "showCommands": false,
+      "showKeybindings": true,
+      "showKeys": false,
+      "showSingleEditorCursorMoves": true
+  },
+  "search.exclude": {
+      "**/*.code-search": true,
+      "**/bower_components": true,
+      "**/node_modules": true
+  },
+  "search.useIgnoreFile s": false,
+  "svelte.enable-ts-plugin": true,
+  "vsicons.dontShowNewVersionMessage": true,
+  "workbench.colorTheme": "Atom One Dark",
+  "workbench.editor.labelFormat": "medium",
+  "workbench.iconTheme": "vscode-icons",
+  "workbench.sideBar.location": "right",
+  "workbench.startupEditor": "newUntitledFile",
+  // "[css]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[handlebars]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[html]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[javascript]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[javascriptreact]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[json]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[jsonc]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[markdown]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[scss]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[svelte]": {
+  //     "editor.defaultFormatter": "svelte.svelte-vscode"
+  // },
+  // "[typescript]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  // "[typescriptreact]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  "git-autoconfig.configList": [
+      {
+          "user.email": "shifas05",
+          "user.name": "Shifas Hassan"
+      },
+      {
+          "user.email": "shifas.hassan@clubessential.com",
+          "user.name": "Shifas Hassan"
+      }
+  ],
+  "editor.formatOnSave": false,
+  "editor.formatOnType": false,
+  "eslint.format.enable": true,
+  "highlight.regexes": {
+      "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *TODO(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
+          "filterFileRegex": ".*(?<!CHANGELOG.md)$",
+          "decorations": [
+              {
+                  "overviewRulerColor": "#ffcc00",
+                  "backgroundColor": "#ffcc00",
+                  "color": "#1f1f1f",
+                  "fontWeight": "bold"
+              },
+              {
+                  "backgroundColor": "#ffcc00",
+                  "color": "#1f1f1f"
+              }
+          ]
+      },
+      "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *(?:FIXME|FIX|BUG|UGLY|DEBUG|HACK)(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
+          "filterFileRegex": ".*(?<!CHANGELOG.md)$",
+          "decorations": [
+              {
+                  "overviewRulerColor": "#cc0000",
+                  "backgroundColor": "#cc0000",
+                  "color": "#1f1f1f",
+                  "fontWeight": "bold"
+              },
+              {
+                  "backgroundColor": "#cc0000",
+                  "color": "#1f1f1f"
+              }
+          ]
+      },
+      "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *(?:REVIEW|OPTIMIZE|TSC)(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
+          "filterFileRegex": ".*(?<!CHANGELOG.md)$",
+          "decorations": [
+              {
+                  "overviewRulerColor": "#00ccff",
+                  "backgroundColor": "#00ccff",
+                  "color": "#1f1f1f",
+                  "fontWeight": "bold"
+              },
+              {
+                  "backgroundColor": "#00ccff",
+                  "color": "#1f1f1f"
+              }
+          ]
+      },
+      "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *(?:IDEA)(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
+          "filterFileRegex": ".*(?<!CHANGELOG.md)$",
+          "decorations": [
+              {
+                  "overviewRulerColor": "#cc00cc",
+                  "backgroundColor": "#cc00cc",
+                  "color": "#1f1f1f",
+                  "fontWeight": "bold"
+              },
+              {
+                  "backgroundColor": "#cc00cc",
+                  "color": "#1f1f1f"
+              }
+          ]
+      }
+  },
+  "terminal.integrated.fontSize": 13,
+  "[vue]": {
+      "editor.defaultFormatter": "Vue.volar"
+  },
+  "git.confirmSync": false,
+  "git.suggestSmartCommit": false,
+  "[php]": {
+      "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+  },
+  "[json]": {
+      "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[sql]": {
+      "editor.defaultFormatter": "mtxr.sqltools"
+  },
+}
